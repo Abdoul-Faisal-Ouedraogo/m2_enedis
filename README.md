@@ -35,8 +35,8 @@ Le projet permet de :
 ## 2. Récupérer le projet
 
 ```powershell
-git clone https://github.com/Abdoul-Faisal-Ouedraogo/App_Enedis.git
-cd App_Enedis
+git clone https://github.com/Abdoul-Faisal-Ouedraogo/m2_enedis
+cd m2_enedis
 ```
 
 Le dépôt contient les sources, l’application, les artefacts de modèles et la
@@ -51,6 +51,7 @@ Depuis la racine du projet :
 
 ```powershell
 py -3.13 -m venv .venv-app
+.\.venv-app\Scripts\Activate.ps1
 .\.venv-app\Scripts\python.exe -m pip install --upgrade pip
 .\.venv-app\Scripts\python.exe -m pip install -r requirements-app.txt
 ```
